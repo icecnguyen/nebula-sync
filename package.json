@@ -1,0 +1,27 @@
+{
+  "name": "nebula-sync",
+  "version": "2.4.1",
+  "description": "Sync env config across microservices",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "test": "vitest run",
+    "lint": "eslint src/",
+    "format": "prettier --write src/"
+  },
+  "keywords": [
+    "env",
+    "config",
+    "sync",
+    "microservices"
+  ],
+  "author": "nebula-sync contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://example.com/nebula-sync.git"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
